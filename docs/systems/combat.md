@@ -5,7 +5,7 @@ title: Combat
 # Combat <span class="pill dev">Implemented (M3 prototype)</span>
 
 ::: warning Prototype, not final
-Combat is **implemented as a prototype** (milestone M3) and is being polished. The rules and numbers on this page and the next three match the current build. Balance is not final: **combos are currently very strong** and will be tuned after playtesting.
+Combat is **implemented as a prototype** (milestone M3). The rules and numbers on this page and the next three match the current build. Balance is not final and is tuned as playtests come in.
 :::
 
 ![A battle against Halford's Vultures on a street at dusk: the timeline strip on top, the party on the right, enemies on the left, and the command and party panels below](/img/battle-start.png)
@@ -132,7 +132,7 @@ Because the patterns are fixed, a good party plans around them: Stagger the Auto
 |---|---|
 | Rules and numbers | Implemented as a prototype (M3) |
 | Battle engine and screen | Done (M3) |
-| Final kits and balance | **Not final.** Combos are currently very strong and will be tuned after playtesting |
+| Final kits and balance | **Not final.** Threefold Dawn was toned down after the first playtest; tuning continues |
 
 ::: info Still being decided
 How many characters fit in a battle party in the full game is open (all four fight together in the demo).

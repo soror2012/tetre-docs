@@ -35,7 +35,7 @@ So a combo trades two or more turns for one large, synergistic effect. The skill
 | **Even Score** | Silas + Lorena | 4 + 0 | 120 | One enemy | Four alternating hits as two friends try to out-hit each other. Each hit gives Lorena 1 Momentum, and the last hit has a higher crit chance |
 | **Firebrand** | Lorena + Vulcan | 0 + 8 | 130 | An enemy row | Spends Lorena's Momentum for extra power; 60% chance of Kindled (Fire, physical) |
 | **Rivals' Accord** | Silas + Hugh | 6 + 8 | 120 | All allies | Heals the party and grants a Barrier, and Silas becomes Attuned. Two leaders who always clash, in step for once |
-| **Threefold Dawn** (Triple) | Silas + Lorena + Vulcan | 8 + 4 + 10 | 150 | All enemies | The Academy trio together. Non-elemental, and **ignores half of the enemy's defense** |
+| **Threefold Dawn** (Triple) | Silas + Lorena + Vulcan | 12 + 6 + 14 | 150 | All enemies | The Academy trio together. Non-elemental, and **ignores half of the enemy's defense** |
 
 ### Rivals' Accord {#rivals-accord}
 
@@ -57,7 +57,7 @@ A combo's power can draw on several members' stats. Crossed Paths, for example, 
 - Using a combo uses up every member's upcoming turn, so a rushed combo can leave the party exposed.
 
 ::: warning Balance note
-Combos are currently **very strong**: an opening *Threefold Dawn* can cut a fight to a third of its length. They will be tuned after playtesting.
+*Threefold Dawn* was toned down after playtesting (lower power, a higher MP cost), so combos shorten a fight rather than end it in the opening round. Balance is still being tuned.
 :::
 
 ::: info Still being decided

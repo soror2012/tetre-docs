@@ -38,9 +38,9 @@ Tetre is in early development. The first goal is a coherent **15 to 25 minute ve
 
 **M4 part 1 is done:** the demo now plays from the title through the first Ward Flicker. A playtest round tightened text readability and sharpened the cast's dialogue.
 
-**Up next:** character art (overworld sprites and walk cycles for the rest of the cast, traced from reference sheets the same way as Silas) and combat balance.
+**Up next:** character art (overworld sprites and walk cycles for the rest of the cast, traced from reference sheets the same way as Silas) and M4 part 2.
 
-**Balance note:** combos are currently very strong (an opening Threefold Dawn can cut a fight to a third of its length). They will be tuned after playtesting, for instance by lowering Threefold Dawn's power, raising its cost or shrinking the ready window.
+**Balance note:** Threefold Dawn was toned down after playtesting (less power, a higher MP cost). Combos now shorten a fight a little instead of ending it in the opening round.
 
 ## M4 part 2
 
