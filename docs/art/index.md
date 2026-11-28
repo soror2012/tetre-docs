@@ -38,8 +38,12 @@ Each ramp runs dark to light. Art may only use these colors.
 | Light comes from the **top-left**; shadows fall bottom-right | One consistent lighting model |
 | Ground tiles carry **texture and wear**, never a flat fill | Worn flagstone, moss in cracks, seeded variation |
 | Walls are 1 to 3 tiles tall with a lit "top" row, floors stay flat | The 3/4 view |
-| Characters are small and readable, about 2.5 heads tall, 16 x 24 px | Distinct silhouettes and colors |
+| Characters are small and readable. Overworld sprites are traced from each character's reference sheet (Silas: 26 x 40 px) | Distinct silhouettes and colors |
 | Healthy areas are saturated and layered | Radiance reads as abundance |
+
+## Light
+
+The pixel art sits under real-time lighting: a low sun from the top-left, normal-mapped tiles that catch it, light shafts through windows, floating motes, soft contact shadows under characters, a gentle depth-of-field toward the top and bottom of the screen, a soft bloom and a warm color grade. Each place has its own lighting preset (a bright courtyard morning, a sunlit classroom, a dusk street, a night-blue title).
 
 ## Characters
 
@@ -49,11 +53,14 @@ See the [signature color table](/characters/#signature-colors).
 
 - **Ward Node:** a tall crystalline formation, water-teal to glass with a slow gold pulse and rising motes. Not a machine.
 - **Ward Flicker:** a brief desaturation toward gray, a pale lattice across the sky, a slight camera shake and an audio dip.
+
+![The Academy courtyard during a Ward Flicker: the colour drained toward gray](/img/flicker-1.png)
+
 - **Hollow:** gray, desaturated, erratic. It reads as wrongness and instability, not as demons.
 
 ## Anti-goals
 
-- Not RPG Maker default: no generic grass squares, beige window boxes or stock fonts.
+- Not RPG Maker default: no generic grass squares, beige window boxes or default engine fonts.
 - No pure black outlines, no flat fills on large areas, no neon.
 - Hollow is never evil purple-and-red demon imagery.
 - Grand Cross is modern fantasy: not medieval-only, and not dystopian.

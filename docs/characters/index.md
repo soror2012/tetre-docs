@@ -18,13 +18,13 @@ Four friends at Grand Cross Academy stand at the center of the opening: Silas, L
 
 ## Signature colors
 
-Every character has a signature color and a silhouette feature, so the cast reads at 16 x 24 pixels.
+Every character has a signature color and a silhouette feature, so the cast reads at overworld-sprite size.
 
 | Character | Signature color | Silhouette hook |
 |---|---|---|
 | Silas | Violet Academy coat, cream scarf | Tousled dark-brown hair, sword at the hip |
 | Lorena | Crimson jacket | High ponytail, gauntlets, a forward-leaning stance |
-| Vulcan | Gold/amber trim over violet | Messy copper hair, oversized sleeves, a lazy slouch |
+| Vulcan | Gold/amber trim over violet | Messy copper hair, oversized sleeves, a relaxed slouch |
 | Hugh | White and cream with gold trim | Neat short blond hair, upright posture |
 | Wing | Deep navy greatcoat, gold epaulettes | Tall, gray-streaked hair, cape |
 | Skyler | Teal Elite uniform | Short silver-blue bob, long rifle on the back |

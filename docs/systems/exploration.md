@@ -6,7 +6,7 @@ title: Exploration & Controls
 
 Exploration is a 3/4 top-down view of towns and places, in the spirit of classic 16-bit JRPGs but with more detail and depth.
 
-![The courtyard of Grand Cross Academy, with flower beds, lampposts, a stag fountain and a noticeboard](/img/w3-planters.png)
+![The courtyard of Grand Cross Academy, with flower beds, lampposts, a stag fountain and a noticeboard](/img/courtyard.png)
 
 ## Controls
 
@@ -17,6 +17,7 @@ Exploration is a 3/4 top-down view of towns and places, in the spirit of classic
 | Cancel | X or Esc |
 | Run (hold) | Shift |
 | Fullscreen | F |
+| Sound on / off | M |
 | Menu | C (reserved for the party menu) |
 
 The game is played with the keyboard. Gamepad support is planned to use the same action map.

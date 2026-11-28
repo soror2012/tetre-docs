@@ -4,7 +4,7 @@
 // Usage: node scripts/portraits.mjs
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -52,6 +52,21 @@ try {
         console.log('wrote', `${name}-${family}.png`);
       } else console.log('missing', family, name);
     }
+  }
+  // Published pxl sprite sheets (public/art/sprite/<name>.png, 3 frames x 4 directions) replace the procedural
+  // placeholder: take the front-facing frame at 4x.
+  for (const name of wanted) {
+    if (!existsSync(join(game, 'public', 'art', 'sprite', `${name}.png`))) continue;
+    const url = await page.evaluate(async (src) => {
+      const img = new Image(); img.src = src; await img.decode();
+      const w = img.width / 3, h = img.height / 4, k = 4;
+      const c = document.createElement('canvas'); c.width = w * k; c.height = h * k;
+      const ctx = c.getContext('2d'); ctx.imageSmoothingEnabled = false;
+      ctx.drawImage(img, 0, 0, w, h, 0, 0, c.width, c.height);
+      return c.toDataURL('image/png');
+    }, `http://localhost:${PORT}/art/sprite/${name}.png`);
+    writeFileSync(join(out, `${name}-sprite.png`), Buffer.from(url.split(',')[1], 'base64'));
+    console.log('wrote', `${name}-sprite.png (published sheet)`);
   }
   // Enemy battlers (single-frame sprites, drawn at 4x).
   for (const name of ['practice_automaton', 'vulture_trooper', 'vulture_engineer', 'vulture_breacher']) {

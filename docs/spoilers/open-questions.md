@@ -33,4 +33,4 @@ These are **deliberately undecided**. Nothing on this site invents an answer to 
 
 ## Presentation
 
-14. The approach to music, sound design and cinematics. The demo is silent so far.
+14. The approach to cinematics. (Music and sound: decided, written in code and rendered to OGG.)

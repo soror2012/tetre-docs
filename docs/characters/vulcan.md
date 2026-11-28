@@ -11,16 +11,16 @@ title: Vulcan
 <dt>Role</dt><dd>Main party member. Battle mage</dd>
 <dt>Age</dt><dd>18 to 19</dd>
 <dt>Colors</dt><dd>Gold/amber trim over violet</dd>
-<dt>Hook</dt><dd>Messy copper hair, oversized sleeves, lazy slouch</dd>
+<dt>Hook</dt><dd>Messy copper hair, oversized sleeves, a relaxed slouch</dd>
 <dt>Status</dt><dd>Playable</dd>
 </dl>
 </div>
 
-Vulcan is Silas's childhood friend: eccentric, fun-loving and occasionally lazy. He brings humor, levity and warmth. The first time you meet him he is under the willow, napping, "having a moment" with the tree.
+Vulcan is Silas's childhood friend: eccentric, fun-loving and occasionally lazy, mostly because he rarely needs to try hard. He brings dry humor, levity and warmth, and he notices things other people miss. The first time you meet him he is under the willow, listening to it hum in the wind.
 
-He and Silas built a strong partnership during their Academy years. **Silas taught Vulcan swordsmanship and Vulcan taught Silas magic.** In Vulcan's telling, he got the worse deal: "Your sword is heavy."
+He and Silas built a strong partnership during their Academy years. **Silas taught Vulcan swordsmanship and Vulcan taught Silas magic.** Vulcan calls it a fair trade, though he still says Silas casts like he's swinging a sword.
 
-He relies on magic but can look after himself in a scuffle, and his reluctance about the Elites is mostly that "the uniforms look itchy."
+He relies on magic but can look after himself in a scuffle. He has no interest in the Elites: they would hand him a uniform and a rulebook, and he would lose the one and rewrite the other.
 
 ## Relationships
 

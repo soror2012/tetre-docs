@@ -10,8 +10,8 @@ Dialogue is data-driven. Every conversation, cutscene and Ward Flicker is a scri
 
 ## The dialogue box
 
-- A violet window with a cream border and gold corner studs.
-- Speaker name in gold, body text in cream.
+- An opaque deep-navy window with a thin gold hairline and a gold cross-diamond on the top edge.
+- Speaker name in gold capitals (Cinzel), body text in cream (Pixelify Sans). See [UI Style](/art/ui).
 - Typewriter text, paged when a line is long.
 - A portrait for named speakers.
 
@@ -43,9 +43,12 @@ One command language drives it all.
 |---|---|
 | `say` | Show a dialogue box (with an optional speaker and portrait) |
 | `choice` | Show a choice and branch on the answer |
-| `if` / `setFlag` | Branch on a story flag; remember something |
+| `if` / `setFlag` / `clearFlag` | Branch on a story flag; remember or forget something |
 | `face`, `move`, `wait` | Direct actors and timing |
 | `fade` | Fade the screen to black and back |
 | `warp` | Move to another map |
 | `flicker` | Play a Ward Flicker |
 | `battle` | Start a battle, then continue on victory or defeat |
+| `music` | Fade the music out, back in, or to another theme |
+| `card` | Show a full-screen text card (the demo's ending) |
+| `title` | Return to the title screen |

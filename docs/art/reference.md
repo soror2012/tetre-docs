@@ -19,6 +19,6 @@ The look of exploration was guided by a single piece of reference concept art: a
 
 ## Where we are
 
-![The Academy courtyard in the current build](/img/w3-planters.png)
+![The Academy courtyard in the current build](/img/courtyard.png)
 
 The build is close on structure, and the polish backlog is about density and warmth: the paving still reads a little gray against the reference's rose flagstone, flower beds can be more generous, and the ground is flat where the reference has terraces. Portraits currently share one face template and will diverge.

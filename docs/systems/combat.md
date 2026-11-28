@@ -8,7 +8,7 @@ title: Combat
 Combat is **implemented as a prototype** (milestone M3) and is being polished. The rules and numbers on this page and the next three match the current build. Balance is not final: **combos are currently very strong** and will be tuned after playtesting.
 :::
 
-![A battle against Halford's Vultures on a night street: the timeline strip on top, the party on the right, enemies on the left, and the command and party panels below](/img/battle-start.png)
+![A battle against Halford's Vultures on a street at dusk: the timeline strip on top, the party on the right, enemies on the left, and the command and party panels below](/img/battle-start.png)
 
 Turn-based battles on a **visible timeline**. Every action has a time cost, so heavy moves delay your next turn and quick moves bring it sooner. Each party member plays differently through a **Trait**, **Passives** and their own **Techs**, and partners who are ready together can fuse their turns into a [Combo Tech](./combo-techs).
 
@@ -113,7 +113,7 @@ The Halford **Vultures** are disciplined professionals, not monsters. They coord
 
 Because the patterns are fixed, a good party plans around them: Stagger the Automaton before its wind-up lands, kill the Engineer before the patches pile up and brace for the Breacher's charge.
 
-![The Techs menu showing Lorena's techs and a Combos section: one combo ready, others marked "Silas not ready"](/img/battle-techs.png)
+![The Techs menu showing Lorena's techs and a Combos section with three ready combos and a description line](/img/battle-techs.png)
 
 ## Encounters and flow
 
@@ -124,14 +124,14 @@ Because the patterns are fixed, a good party plans around them: Stagger the Auto
 - **HP and MP carry over** between battles. When you're hurt, go back and talk to Hugh again after his first chat. He patches the whole party up.
 - **Encounters:** the training bout (two Automata), a Vultures patrol (two Troopers and an Engineer) and a tougher Breacher group (a Breacher, a Trooper and an Engineer). The Vultures fights can't be fled.
 
-![The victory screen: each survivor gains XP, with level-up lines and a new passive](/img/battle-victory.png)
+![The victory screen: each survivor gains XP, with a level-up line and stat gains per character](/img/battle-victory.png)
 
 ## Status of this page
 
 | Part | State |
 |---|---|
 | Rules and numbers | Implemented as a prototype (M3) |
-| Battle engine and screen | Working, in integration and polish |
+| Battle engine and screen | Done (M3) |
 | Final kits and balance | **Not final.** Combos are currently very strong and will be tuned after playtesting |
 
 ::: info Still being decided

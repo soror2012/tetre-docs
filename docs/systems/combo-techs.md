@@ -17,7 +17,7 @@ On a character's turn a combo is listed when **all** of these hold:
 
 If a combo fails, it shows what is wrong: "Lorena not ready", "Vulcan: MP" or "Vulcan: KO". A Triple with one KO'd partner still shows, marked with that reason. Combos whose members aren't in the party are hidden, and so is a combo whose partners are **all** KO'd.
 
-![Lorena's Techs menu with a Combos section: Firebrand is ready, Even Score and Threefold Dawn say "Silas not ready"](/img/battle-techs.png)
+![Lorena's Techs menu with a Combos section: Even Score, Firebrand and Threefold Dawn are all ready](/img/battle-techs.png)
 
 ## What a combo costs
 

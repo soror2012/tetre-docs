@@ -60,7 +60,7 @@ Every page outside the red **⚠ Spoilers / Design Bible** group at the bottom o
 </div>
 
 <div class="home-shots">
-  <figure><Pic src="/img/w3-planters.png" alt="The Academy courtyard: flower beds, lampposts, a stag fountain and a noticeboard" /><figcaption>The Academy courtyard, a rose-flagstone plaza with planters, lampposts and a stag fountain.</figcaption></figure>
+  <figure><Pic src="/img/courtyard.png" alt="The Academy courtyard: flower beds, lampposts, a stag fountain and a noticeboard" /><figcaption>The Academy courtyard, a rose-flagstone plaza with planters, lampposts and a stag fountain.</figcaption></figure>
   <figure><Pic src="/img/w3-vulcan-choice.png" alt="Vulcan asks Silas whether he wants to spar after class, with a Yes/No choice box" /><figcaption>Vulcan, by the willow, offers a choice: spar after class?</figcaption></figure>
   <figure><Pic src="/img/w3-hugh-dialogue.png" alt="Hugh greets Silas in the courtyard with a dialogue box and portrait" /><figcaption>Hugh, eager as ever, with a portrait and typewriter dialogue.</figcaption></figure>
 </div>
