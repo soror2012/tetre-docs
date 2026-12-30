@@ -8,10 +8,10 @@ title: Vulcan
 <Pic src="/img/portraits/vulcan-portrait.png" alt="Portrait of Vulcan" />
 <Pic class="sprite" src="/img/portraits/vulcan-sprite.png" alt="Overworld sprite of Vulcan" />
 <dl>
-<dt>Role</dt><dd>Main party member. Battle mage</dd>
+<dt>Role</dt><dd>Main party member. Battle mage: magic and sword</dd>
 <dt>Age</dt><dd>18 to 19</dd>
-<dt>Colors</dt><dd>Gold/amber trim over violet</dd>
-<dt>Hook</dt><dd>Messy copper hair, oversized sleeves, a relaxed slouch</dd>
+<dt>Colors</dt><dd>Academy navy shirt with a red and cream stripe</dd>
+<dt>Hook</dt><dd>Spiky scarlet hair, rolled sleeves, a sword at the hip</dd>
 <dt>Status</dt><dd>Playable</dd>
 </dl>
 </div>

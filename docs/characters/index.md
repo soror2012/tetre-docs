@@ -22,10 +22,10 @@ Every character has a signature color and a silhouette feature, so the cast read
 
 | Character | Signature color | Silhouette hook |
 |---|---|---|
-| Silas | Violet Academy coat, cream scarf | Tousled dark-brown hair, sword at the hip |
-| Lorena | Crimson jacket | High ponytail, gauntlets, a forward-leaning stance |
-| Vulcan | Gold/amber trim over violet | Messy copper hair, oversized sleeves, a relaxed slouch |
-| Hugh | White and cream with gold trim | Neat short blond hair, upright posture |
+| Silas | Academy navy with red trim, steel pauldrons | Tousled dirty-blond hair, sword at the hip |
+| Lorena | Academy navy, red and cream, steel pauldrons | Dark-brown ponytail with a red ribbon, halberd |
+| Vulcan | Academy navy with a red and cream stripe | Spiky scarlet hair, rolled sleeves, sword at the hip |
+| Hugh | Steel plate over navy, gold cross | Spiky blond hair, full plate, greatsword |
 | Wing | Deep navy greatcoat, gold epaulettes | Tall, gray-streaked hair, cape |
 | Skyler | Teal Elite uniform | Short silver-blue bob, long rifle on the back |
 | Professor | Muted plum robes | Spectacles, a book |
@@ -36,7 +36,7 @@ Every character has a signature color and a silhouette feature, so the cast read
 - **Silas and Vulcan** are childhood friends who taught each other: Silas swordwork, Vulcan magic.
 - **Silas and Lorena** are friendly competitors. She keeps a running score.
 
-Their portraits here are the game's current placeholder art. Final art will follow the same palette and silhouette rules.
+Silas, Lorena, Vulcan and Hugh's overworld sprites are final, with a full walk cycle, and follow their character sheets. The portraits here are still placeholder art. Final art will follow the same palette and silhouette rules.
 
 ::: info Still being decided
 The full roster of the party as the story grows, party size in battle and the names of the Professor and the Vultures' commander are open questions.

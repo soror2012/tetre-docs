@@ -10,8 +10,8 @@ title: Silas
 <dl>
 <dt>Role</dt><dd>Protagonist. Spellblade (balanced)</dd>
 <dt>Age</dt><dd>18 to 19</dd>
-<dt>Colors</dt><dd>Violet Academy coat, cream scarf</dd>
-<dt>Hook</dt><dd>Tousled dark-brown hair, sword at the hip</dd>
+<dt>Colors</dt><dd>Academy navy with red trim, two steel pauldrons</dd>
+<dt>Hook</dt><dd>Tousled dirty-blond hair, sword at the hip</dd>
 <dt>Status</dt><dd>Playable</dd>
 </dl>
 </div>
